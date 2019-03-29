@@ -1,7 +1,7 @@
 # **Aplicación Torneos-UNQ**
 
 ## Alcance
-Este proyecto va dirigido a los encargados del area de Deporte de la UNQ que se encargar de organizar los torneos de futbol internos. Y también a los estudiantes que quieran informarse y participar de los mismos.
+Este proyecto va dirigido a los encargados del area de Deportes de la UNQ que se encargan de organizar los torneos de futbol internos. Y también a los estudiantes que quieran informarse y participar de los mismos.
 
 ## Objetivo
 El objetivo de la aplicación es ayudar al administrador del torneo a gestionar de una manera mas eficiente y ordenada cada uno y poder informar masivamente a los participantes del mismo.
