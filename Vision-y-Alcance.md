@@ -11,5 +11,4 @@ En una primer versión se espera que la aplicación permita:
 1. Generar un nuevo Torneo.
 2. Cargar equipos y jugadores.
 3. Crear y modificar un fixture.
-4. Notificar de algun inconveniente en los partidos.
-5. Controlar los jugadores habilitados por cada partido.
+4. Inscribirse a un torneo.
